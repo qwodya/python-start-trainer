@@ -32,6 +32,7 @@
 - `docs/` — методичні матеріали та документація для вчителів ЗЗСО:
   - `docs/instruction.md` — методичні рекомендації щодо застосування тренажера.
   - `docs/requirements.md` — детальна специфікація вимог, User Stories та межі MVP (MoSCoW).
+  - [docs/ui-ux-design.md](./docs/ui-ux-design.md) — специфікація UI/UX дизайну, експортовані макети (`docs/design/`) та [інтерактивний прототип у Penpot](https://design.penpot.app/?screen=viewer&file-id=eefcddd4-c46e-813b-8009-0fa126b3b659&page-id=20e64e16-0be6-80c8-8009-0fa2257367b7&section=interactions&frame-id=20e64e16-0be6-80c8-8009-0fa4c9c0b3ae&index=0&share-id=432b1e91-15b8-499d-aa89-6f35d6c53964).
 
 ## 5. Налаштування робочого середовища та запуск
 
